@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: super-important-app
+  title: super-important-app
+  annotations:
+    github.com/project-slug: rhdh-beginners-guide/super-important-app
+    backstage.io/kubernetes-id: super-important-app
+    argocd/app-name: super-important-app-rhdh
+  tags:
+    - quarkus
+    - java
+    - maven
+spec:
+  type: service
+  owner: superusers
+  lifecycle: experimental
